@@ -12,9 +12,12 @@ This port leverages all built-in hardware capabilities of the board:
 
 All ported and tested cores for DE1-SoC will be available under this Wiki main index page.
 
-![MiSTer-DE10-Standard](https://user-images.githubusercontent.com/48863050/55107010-8e294600-50d0-11e9-8718-ee592f3e6f1a.jpg)
+![DE1-SoC](https://user-images.githubusercontent.com/48859672/56113337-d87a4600-5f5d-11e9-933c-df4e4542ffdc.jpg)
 
-![MiSTer-DE10-Standard-pinout](https://user-images.githubusercontent.com/48859672/55236479-50dbca00-5230-11e9-9db0-d009b119f8e2.jpg)
+
+![DE1-SoC-pinout](https://user-images.githubusercontent.com/48859672/56113358-ed56d980-5f5d-11e9-830a-c0c0b1f26321.jpg)
+
+
 
 DE1-SoC is a medium sized FPGA, big systems can be created. It's also possible to add support from ARM side. For example TZX tape format can be parsed on ARM and then send to FPGA. Firmware is not limited by code size or available RAM. It'e even possible to emulate some parts of system on ARM which is not available in FPGA (so-called hybrid emulator).
 
