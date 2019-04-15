@@ -76,7 +76,7 @@ Download the latest [Menu Core](https://github.com/MiSTer-DE1-SoC/Menu_MiSTer) t
 
 You can find core list on the right sidebar box.
 
-[DE1-SoC ported Cores](https://github.com/MiSTer-DE1-SoC/Menu_MiSTer/wiki/_Sidebar)
+[DE1-SoC ported Cores](https://github.com/MiSTer-DE1-SoC/Main_MiSTer/wiki/_Sidebar)
 
 
 This project brought to you by
