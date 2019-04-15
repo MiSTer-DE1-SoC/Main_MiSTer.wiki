@@ -24,15 +24,17 @@ DE1-SoC port of MiSTer scales original video resolution to a standard VGA resolu
 
 **1. You need to set the dip switches on the board to the following position**
 
-You can find the dip switches on the bottom-left corner:
+You can find the dip switches on the back of the FPGA board:
 
-<img width="762" alt="MiSTer-DE10-Standard-DIP-switches1" src="https://user-images.githubusercontent.com/48863050/55109151-6ab4ca00-50d5-11e9-8bab-938d6fcbe436.png">
+![DE1-SoC-DIP_switch-MiSTer1](https://user-images.githubusercontent.com/48859672/56113024-ef6c6880-5f5c-11e9-86e2-64f06922f246.jpg)
  
  
 
 Zoomed dip switch status:
 
-<img width="330" alt="MiSTer-DE10-Standard-DIP-switches2" src="https://user-images.githubusercontent.com/48863050/55109216-93d55a80-50d5-11e9-976a-3ac99f1fdc87.png">
+
+![DE1-SoC-DIP_switch-MiSTer2](https://user-images.githubusercontent.com/48859672/56113080-175bcc00-5f5d-11e9-80ad-5afc5104988c.jpg)
+
 
 If you miss this step your board is not able to boot-up from the SDCard and not able to load the menu.rbf file and your video output will be blank.
 
