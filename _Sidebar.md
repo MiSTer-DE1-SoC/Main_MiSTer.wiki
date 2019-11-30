@@ -5,6 +5,7 @@
 
 ### Cores:
 * [Apple 1](https://github.com/MiSTer-DE1-SoC/Apple-I_MiSTer)
+* [Atari 2600](https://github.com/MiSTer-DE1-SoC/Atari2600_MiSTer)
 * [ao486](https://github.com/MiSTer-DE1-SoC/ao486_MiSTer)
 * [Commodore 64, Ultimax](https://github.com/MiSTer-DE1-SoC/C64_MiSTer)
 * [Genesis, Megadrive](https://github.com/MiSTer-DE1-SoC/Genesis_MiSTer)
