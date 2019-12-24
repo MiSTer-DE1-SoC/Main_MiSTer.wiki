@@ -20,7 +20,7 @@
 
 ### 16-bit and 32-bit Computers
 * [Amiga](https://github.com/MiSTer-DE1-SoC/Minimig-AGA_MiSTer)
-* [ao486 (PC 386)]https://github.com/MiSTer-DE1-SoC/ao486_MiSTer)
+* [ao486 (PC 386)](https://github.com/MiSTer-DE1-SoC/ao486_MiSTer)
 
 ### Console - 1st and 2nd Gen
 * [Atari 2600](https://github.com/MiSTer-DE1-SoC/Atari2600_MiSTer)
