@@ -1,15 +1,37 @@
-### Tool:
+### Tooling
 * [SD-Installer-Win64_MiSTer](https://github.com/MiSTer-DE1-SoC/SD-Installer-Win64_MiSTer)
-### Menu Core:
+### Menu Core
 * [Menu_MiSTer](https://github.com/MiSTer-DE1-SoC/Menu_MiSTer)
 
-### Cores:
+## FPGA Cores
+
+### Historical Computing
+* [Altair 8800](https://github.com/MiSTer-DE1-SoC/Altair8800_Mister)
+* [DEC PDP-1](https://github.com/MiSTer-DE1-SoC/PDP1_MiSTer)
+
+### Early Computers
 * [Apple 1](https://github.com/MiSTer-DE1-SoC/Apple-I_MiSTer)
-* [Atari 2600](https://github.com/MiSTer-DE1-SoC/Atari2600_MiSTer)
-* [ao486](https://github.com/MiSTer-DE1-SoC/ao486_MiSTer)
+* [Aquarius](https://github.com/MiSTer-DE1-SoC/Aquarius_MISTer)
+* [Atari 800XL](https://github.com/MiSTer-DE1-SoC/Atari800_MiSTer)
+* [Commodore 16, Plus/4](https://github.com/MiSTer-DE1-SoC/C16_MiSTer)
+
+### 8-Bit Computers
 * [Commodore 64, Ultimax](https://github.com/MiSTer-DE1-SoC/C64_MiSTer)
+
+### 16-bit and 32-bit Computers
+* [Amiga](https://github.com/MiSTer-DE1-SoC/Minimig-AGA_MiSTer)
+* [ao486 (PC 386)]https://github.com/MiSTer-DE1-SoC/ao486_MiSTer)
+
+### Console - 1st and 2nd Gen
+* [Atari 2600](https://github.com/MiSTer-DE1-SoC/Atari2600_MiSTer)
+* Atari 5200 - Not supported on DE1-SoC, not fit to 85K-LE-s
+
+### Console - 3rd Gen
+* NES - Not supported on DE1-SoC, not fit to 85K-LE-s
+
+### Console - 4th Gen
 * [Genesis, Megadrive](https://github.com/MiSTer-DE1-SoC/Genesis_MiSTer)
-* [Minimig-AGA_MiSTer](https://github.com/MiSTer-DE1-SoC/Minimig-AGA_MiSTer)
+* [NeoGeo](https://github.com/MiSTer-DE1-SoC/NeoGeo_MiSTer)
 * [SNES_MiSTer](https://github.com/MiSTer-DE1-SoC/SNES_MiSTer)
 
 ### Others:
