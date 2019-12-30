@@ -14,6 +14,8 @@
 * [Aquarius](https://github.com/MiSTer-DE1-SoC/Aquarius_MISTer)
 * [Atari 800XL](https://github.com/MiSTer-DE1-SoC/Atari800_MiSTer)
 * [Commodore 16, Plus/4](https://github.com/MiSTer-DE1-SoC/C16_MiSTer)
+* [Commodore PET](https://github.com/MiSTer-DE1-SoC/PET2001_MiSTer)
+* [Jupiter Ace](https://github.com/MiSTer-DE1-SoC/Jupiter_MiSTer)
 
 ### 8-Bit Computers
 * [Commodore 64, Ultimax](https://github.com/MiSTer-DE1-SoC/C64_MiSTer)
