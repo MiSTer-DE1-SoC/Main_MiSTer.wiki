@@ -1,7 +1,13 @@
 ### Tooling
 * [SD-Installer-Win64_MiSTer](https://github.com/MiSTer-DE1-SoC/SD-Installer-Win64_MiSTer)
+
+## Essentials
+
 ### Menu Core
 * [Menu_MiSTer](https://github.com/MiSTer-DE1-SoC/Menu_MiSTer)
+
+### MiSTer Main
+* [Main_MiSTer](https://github.com/MiSTer-DE1-SoC/Main_MiSTer)
 
 ## FPGA Cores
 
@@ -16,6 +22,12 @@
 * [Commodore 16, Plus/4](https://github.com/MiSTer-DE1-SoC/C16_MiSTer)
 * [Commodore PET](https://github.com/MiSTer-DE1-SoC/PET2001_MiSTer)
 * [Jupiter Ace](https://github.com/MiSTer-DE1-SoC/Jupiter_MiSTer)
+* [TI-99/4A](https://github.com/MiSTer-DE1-SoC/TI-99_4A_MiSTer)
+* [ZX81](https://github.com/MiSTer-DE1-SoC/ZX81_MiSTer)
+
+### Eastern Computers
+* [Apogee](https://github.com/MiSTer-DE1-SoC/Apogee_MiSTer)
+* [BK0011M](https://github.com/MiSTer-DE1-SoC/BK0011M_MiSTer)
 
 ### 8-Bit Computers
 * [Commodore 64, Ultimax](https://github.com/MiSTer-DE1-SoC/C64_MiSTer)
@@ -35,6 +47,3 @@
 * [Genesis, Megadrive](https://github.com/MiSTer-DE1-SoC/Genesis_MiSTer)
 * [NeoGeo](https://github.com/MiSTer-DE1-SoC/NeoGeo_MiSTer)
 * [SNES_MiSTer](https://github.com/MiSTer-DE1-SoC/SNES_MiSTer)
-
-### Others:
-* [Main_MiSTer](https://github.com/MiSTer-DE1-SoC/Main_MiSTer)
