@@ -28,13 +28,22 @@
 ### Eastern Computers
 * [Apogee](https://github.com/MiSTer-DE1-SoC/Apogee_MiSTer)
 * [BK0011M](https://github.com/MiSTer-DE1-SoC/BK0011M_MiSTer)
+* [Orao](https://github.com/MiSTer-DE1-SoC/Orao_MiSTer)
 
 ### 8-Bit Computers
+* [Amstrad CPC 6128](https://github.com/MiSTer-DE1-SoC/Amstrad_MiSTer)
+* [Apple II+](https://github.com/MiSTer-DE1-SoC/Apple-II_MiSTer)
 * [Commodore 64, Ultimax](https://github.com/MiSTer-DE1-SoC/C64_MiSTer)
+* [Commodore VIC-20](https://github.com/MiSTer-DE1-SoC/VIC20_MiSTer)
+* [MSX](https://github.com/MiSTer-DE1-SoC/MSX_MiSTer)
+* [SAM Coupe](https://github.com/MiSTer-DE1-SoC/SAM-Coupe_MiSTer)
+* [Sinclair QL](https://github.com/MiSTer-DE1-SoC/QL_MiSTer)
+* [ZX Spectrum](https://github.com/MiSTer-DE1-SoC/ZX-Spectrum_MISTer)
 
 ### 16-bit and 32-bit Computers
-* [Amiga](https://github.com/MiSTer-DE1-SoC/Minimig-AGA_MiSTer)
+* [Acorn Archimedes](https://github.com/MiSTer-DE1-SoC/Archie_MiSTer)
 * [ao486 (PC 386)](https://github.com/MiSTer-DE1-SoC/ao486_MiSTer)
+* [Amiga](https://github.com/MiSTer-DE1-SoC/Minimig-AGA_MiSTer)
 
 ### Console - 1st and 2nd Gen
 * [Atari 2600](https://github.com/MiSTer-DE1-SoC/Atari2600_MiSTer)
