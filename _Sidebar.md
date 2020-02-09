@@ -44,7 +44,7 @@
 * [Acorn Archimedes](https://github.com/MiSTer-DE1-SoC/Archie_MiSTer)
 * [ao486 (PC 386)](https://github.com/MiSTer-DE1-SoC/ao486_MiSTer)
 * [Amiga](https://github.com/MiSTer-DE1-SoC/Minimig-AGA_MiSTer)
-* [Apple Macintosh Plus](hhttps://github.com/MiSTer-DE1-SoC/MacPlus_MiSTer)
+* [Apple Macintosh Plus](https://github.com/MiSTer-DE1-SoC/MacPlus_MiSTer)
 
 ### Console - 1st and 2nd Gen
 * [Astrocade](https://github.com/MiSTer-DE1-SoC/Astrocade_MiSTer)
